@@ -1,0 +1,11 @@
+.DS_Store
+*.class
+out/
+build/
+target/
+*.jar
+*.war
+*.pdf
+*.docx
+__pycache__/
+.ipynb_checkpoints/
